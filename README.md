@@ -64,7 +64,10 @@ not biological differential expression analysis.
 - Paired-end Illumina runs with FASTQ links: 473
 - Tissue candidates: 345
 - Small datasets selected: 4
-- Fully processed run: DRR998047
+- Fully processed RNA-seq runs: 4/4
+- Successful FASTQ integrity verification
+- Raw and processed read quality control
+- Successful MultiQC report generation
 
 ## Troubleshooting
 
@@ -107,21 +110,22 @@ must be available in the generated metadata table.
 
 ## Project Status
 
-Work in progress.
+### Completed
 
-Completed:
 - ENA metadata retrieval and filtering
-- Automated FASTQ retrieval and integrity checks
-- Local Slurm installation and job scheduling
-- Slurm dependencies and job arrays
-- Complete QC and preprocessing of the first RNA-seq run
+- Automated FASTQ downloads and MD5 integrity checks
+- Local single-node Slurm cluster configuration
+- Slurm job dependencies and job arrays
+- Network error handling and download recovery
+- Quality control and preprocessing of all four RNA-seq runs
+- MultiQC report generation
 
-Ongoing:
-- Processing of the remaining three sequencing runs
-- Validation of download recovery
-- MultiQC reporting
+### Planned Extensions
+
 - Central workflow orchestration
-- Separate DNA variant calling workflow
+- Separate DNA alignment and variant calling workflow
+- Extended technical documentation
+
 
 Raw and processed sequencing files are excluded
 from version control.
