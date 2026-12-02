@@ -1,0 +1,31 @@
+.venv/
+__pycache__/
+data/raw/
+data/reference/
+*.fastq
+*.fastq.gz
+*.sam
+*.bam
+*.bai
+
+# Generated data
+data/raw/
+data/processed/
+data/reference/
+*.fastq
+*.fastq.gz
+*.part
+*.bad.*
+*.sam
+*.bam
+*.bai
+
+# Local environments and credentials
+.venv/
+__pycache__/
+.env
+*.pem
+*.key
+
+# Generated logs
+logs/

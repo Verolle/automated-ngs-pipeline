@@ -1,0 +1,11 @@
+Job ID: 3
+Run accession: DRR998047
+Start: Wed Dec  2 15:19:26 CET 2026
+=== FASTQ Download: DRR998047 ===
+2026-12-02T15:19:26+01:00
+Already verified: DRR998047_1.fastq.gz
+Already verified: DRR998047_2.fastq.gz
+=== Download completed successfully ===
+60M	/home/verolle/automated-ngs-pipeline/data/raw/DRR998047
+End: Wed Dec  2 15:19:27 CET 2026
+FASTQ download completed successfully.

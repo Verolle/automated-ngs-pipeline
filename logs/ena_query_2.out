@@ -1,0 +1,21 @@
+Job ID: 2
+Start: Wed Dec  2 15:18:56 CET 2026
+Querying ENA...
+Retrieved runs: 1000
+
+=== ENA retrieval summary ===
+Total runs: 1000
+Paired-end Illumina runs with FASTQ: 473
+Tissue candidates: 345
+Small datasets: 4
+
+Smallest available datasets:
+run_accession matched_tissue_terms  total_fastq_mb
+    DRR998047                 root           61.95
+    DRR541588               flower          271.21
+    DRR998055                 root          410.30
+    DRR998057                 root          464.12
+
+Metadata files saved successfully.
+End: Wed Dec  2 15:19:19 CET 2026
+ENA query completed successfully.
