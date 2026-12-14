@@ -19,5 +19,9 @@ echo "Start: $(date)"
 
 .venv/bin/python scripts/ena/query_ena.py
 
+if [[ "${1:-}" == "--select" ]]; then
+    .venv/bin/python scripts/ena/select_runs.py --refresh
+fi
+
 echo "End: $(date)"
 echo "ENA query completed successfully."

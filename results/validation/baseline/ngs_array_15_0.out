@@ -1,0 +1,31 @@
+=== NGS pipeline ===
+Job ID: 17
+Array Job ID: 15
+Array Task ID: 0
+Run accession: DRR998047
+Start: Mon Dec 14 15:26:14 CET 2026
+=== FASTQ download ===
+=== FASTQ Download: DRR998047 ===
+2026-12-14T15:26:14+01:00
+Already verified: DRR998047_1.fastq.gz
+Already verified: DRR998047_2.fastq.gz
+=== Download completed successfully ===
+12K	/home/verolle/automated-ngs-pipeline/runs/baseline_gHPNB7Hb/data/raw/DRR998047
+=== Quality control ===
+=== Quality control: DRR998047 ===
+Start: Mon Dec 14 15:26:15 CET 2026
+Step 1: Raw read quality control
+application/gzip
+application/gzip
+Analysis complete for DRR998047_2.fastq.gz
+Analysis complete for DRR998047_1.fastq.gz
+Step 2: Read preprocessing
+Step 3: Clean read quality control
+application/gzip
+application/gzip
+Analysis complete for DRR998047_2_clean.fastq.gz
+Analysis complete for DRR998047_1_clean.fastq.gz
+End: Mon Dec 14 15:27:19 CET 2026
+Quality control completed successfully.
+End: Mon Dec 14 15:27:19 CET 2026
+Pipeline completed successfully: DRR998047

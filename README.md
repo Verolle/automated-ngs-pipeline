@@ -122,13 +122,47 @@ must be available in the generated metadata table.
 
 ### Planned Extensions
 
-- Central workflow orchestration
+- Refresh-mode validation
 - Separate DNA alignment and variant calling workflow
 - Extended technical documentation
 
 
 Raw and processed sequencing files are excluded
 from version control.
+
+
+## Central Workflow Orchestration
+
+The workflow supports three execution modes:
+
+- `bash run_pipeline.sh --smoke`
+- `bash run_pipeline.sh --baseline`
+- `bash run_pipeline.sh --refresh`
+
+Features:
+
+- Automated run selection and validation
+- Isolated execution directories
+- Reuse of existing FASTQ files
+- Automated Slurm job submission
+- Job dependencies and resource management
+
+### Baseline Validation
+
+The complete baseline workflow was successfully
+validated on December 14, 2026.
+
+- NGS array job: 15
+- Successfully processed runs: 4/4
+- MultiQC job: 16
+- MultiQC reporting: successful
+
+Execution logs are available in
+`results/validation/baseline/`.
+
+The refresh mode is implemented but has not yet
+been validated in a complete execution.
+
 
 ## Data Source
 
