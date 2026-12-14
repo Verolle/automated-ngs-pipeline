@@ -1,0 +1,57 @@
+=== NGS pipeline ===
+Job ID: 10
+Array Job ID: 9
+Array Task ID: 1
+Run accession: DRR541588
+Start: Wed Dec  2 16:42:59 CET 2026
+=== FASTQ download ===
+=== FASTQ Download: DRR541588 ===
+2026-12-02T16:42:59+01:00
+Downloading or resuming: DRR541588_1.fastq.gz
+Attempt 1/8
+Retrying in 15 seconds...
+Attempt 2/8
+Existing bytes: 15335747
+Retrying in 15 seconds...
+Attempt 3/8
+Existing bytes: 21407431
+Retrying in 15 seconds...
+Attempt 4/8
+Existing bytes: 21407431
+Retrying in 15 seconds...
+Attempt 5/8
+Existing bytes: 109367296
+Verifying MD5 checksum...
+/home/verolle/automated-ngs-pipeline/data/raw/DRR541588/DRR541588_1.fastq.gz.part: OK
+Successfully verified: DRR541588_1.fastq.gz
+Downloading or resuming: DRR541588_2.fastq.gz
+Attempt 1/8
+Retrying in 15 seconds...
+Attempt 2/8
+Existing bytes: 10159747
+Retrying in 15 seconds...
+Attempt 3/8
+Existing bytes: 68047430
+Verifying MD5 checksum...
+/home/verolle/automated-ngs-pipeline/data/raw/DRR541588/DRR541588_2.fastq.gz.part: OK
+Successfully verified: DRR541588_2.fastq.gz
+=== Download completed successfully ===
+259M	/home/verolle/automated-ngs-pipeline/data/raw/DRR541588
+=== Quality control ===
+=== Quality control: DRR541588 ===
+Start: Wed Dec  2 19:20:49 CET 2026
+Step 1: Raw read quality control
+application/gzip
+application/gzip
+Analysis complete for DRR541588_1.fastq.gz
+Analysis complete for DRR541588_2.fastq.gz
+Step 2: Read preprocessing
+Step 3: Clean read quality control
+application/gzip
+application/gzip
+Analysis complete for DRR541588_1_clean.fastq.gz
+Analysis complete for DRR541588_2_clean.fastq.gz
+End: Wed Dec  2 19:23:19 CET 2026
+Quality control completed successfully.
+End: Wed Dec  2 19:23:19 CET 2026
+Pipeline completed successfully: DRR541588

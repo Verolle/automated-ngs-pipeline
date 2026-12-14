@@ -1,0 +1,40 @@
+=== NGS pipeline ===
+Job ID: 9
+Array Job ID: 9
+Array Task ID: 3
+Run accession: DRR998057
+Start: Wed Dec  2 19:33:43 CET 2026
+=== FASTQ download ===
+=== FASTQ Download: DRR998057 ===
+2026-12-02T19:33:43+01:00
+Downloading or resuming: DRR998057_1.fastq.gz
+Attempt 1/8
+Existing bytes: 12734464
+Verifying MD5 checksum...
+/home/verolle/automated-ngs-pipeline/data/raw/DRR998057/DRR998057_1.fastq.gz.part: OK
+Successfully verified: DRR998057_1.fastq.gz
+Downloading or resuming: DRR998057_2.fastq.gz
+Attempt 1/8
+Verifying MD5 checksum...
+/home/verolle/automated-ngs-pipeline/data/raw/DRR998057/DRR998057_2.fastq.gz.part: OK
+Successfully verified: DRR998057_2.fastq.gz
+=== Download completed successfully ===
+443M	/home/verolle/automated-ngs-pipeline/data/raw/DRR998057
+=== Quality control ===
+=== Quality control: DRR998057 ===
+Start: Wed Dec  2 19:48:14 CET 2026
+Step 1: Raw read quality control
+application/gzip
+application/gzip
+Analysis complete for DRR998057_2.fastq.gz
+Analysis complete for DRR998057_1.fastq.gz
+Step 2: Read preprocessing
+Step 3: Clean read quality control
+application/gzip
+application/gzip
+Analysis complete for DRR998057_2_clean.fastq.gz
+Analysis complete for DRR998057_1_clean.fastq.gz
+End: Wed Dec  2 19:52:35 CET 2026
+Quality control completed successfully.
+End: Wed Dec  2 19:52:35 CET 2026
+Pipeline completed successfully: DRR998057

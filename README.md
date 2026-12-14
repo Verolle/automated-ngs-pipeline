@@ -19,7 +19,7 @@ using a local single-node Slurm cluster under WSL2.
 - ENA Portal API
 - FastQC 0.12.1
 - fastp 0.23.4
-- MultiQC (planned reporting step)
+- MultiQC
 - Git and GitHub
 
 ## Workflow
@@ -58,13 +58,15 @@ Organism: Arabidopsis thaliana
 These datasets are used for technical workflow testing,
 not biological differential expression analysis.
 
-## Initial Results
+## Results
 
 - Retrieved RNA-seq runs: 1,000
 - Paired-end Illumina runs with FASTQ links: 473
 - Tissue candidates: 345
 - Small datasets selected: 4
-- Fully processed run: DRR998047
+- Fully processed RNA-seq runs: 4/4
+- Successful raw and processed read quality control
+- Successful MultiQC report generation
 
 ## Troubleshooting
 
@@ -114,12 +116,11 @@ Completed:
 - Automated FASTQ retrieval and integrity checks
 - Local Slurm installation and job scheduling
 - Slurm dependencies and job arrays
-- Complete QC and preprocessing of the first RNA-seq run
+- Complete QC and preprocessing of all four RNA-seq runs
+- Successful recovery from interrupted downloads
+- MultiQC report generation
 
 Ongoing:
-- Processing of the remaining three sequencing runs
-- Validation of download recovery
-- MultiQC reporting
 - Central workflow orchestration
 - Separate DNA variant calling workflow
 
